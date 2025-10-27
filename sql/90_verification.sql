@@ -40,9 +40,9 @@ WHERE p.product_id IS NULL;
 SELECT 'sales_by_product_line' AS table_name, COUNT(*) AS row_count
 FROM adw_mart.sales_by_product_line;
 
-SELECT product_line, total_sales, total_units
+SELECT product_line, revenue AS total_revenue
 FROM adw_mart.sales_by_product_line
-ORDER BY total_sales DESC
+ORDER BY revenue DESC
 LIMIT 10;
 
 -- 6. Optional: Year-over-year trend check
